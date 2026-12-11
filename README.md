@@ -1,0 +1,1 @@
+This project focuses on machine learning classification using Python and Scikit-learn. It applies feature selection techniques, including Recursive Feature Elimination (RFE), and uses Random Forest classification with GridSearchCV for hyperparameter optimization. Model performance is evaluated using accuracy and classification reports.
